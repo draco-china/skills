@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+    "sha": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
     "map": {
       "archify": "skills/archify"
     }
@@ -26,7 +26,7 @@
   {
     "repo": "hyhmrright/brooks-lint",
     "ref": "main",
-    "sha": "cb7fd5211ebcf12b34f3cf96c2368483b2e25e97",
+    "sha": "b383a3d8520563e8967ec9da47584876dce78df1",
     "map": {
       "skills/_shared": "skills/_shared",
       "skills/brooks-audit": "skills/brooks-audit",
