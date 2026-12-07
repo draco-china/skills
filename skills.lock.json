@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "a6bc02e150bc12c9394433d16fb063d03a046769",
+    "sha": "fb0725dfe2e5d9d43155c09e78d1cc6f4ab2ac0f",
     "map": {
       "archify": "skills/archify"
     }
@@ -48,7 +48,7 @@
   {
     "repo": "VoltAgent/awesome-design-md",
     "ref": "main",
-    "sha": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+    "sha": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
     "map": {
       "design-md": "skills/design-md/references/awesome-design-md"
     }
