@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "2c8eadfe116fd49e53ac8bc7e0b90495758335e5",
+    "sha": "9a3b10596d595ec7e97064f0d439b7bc4576c366",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "fb0725dfe2e5d9d43155c09e78d1cc6f4ab2ac0f",
+    "sha": "a8f69f75e66591625aa3921ebd53667c80d80185",
     "map": {
       "archify": "skills/archify"
     }
@@ -26,7 +26,7 @@
   {
     "repo": "hyhmrright/brooks-lint",
     "ref": "main",
-    "sha": "7aa782271b4f9cf9bfafe7d9c70c4f650c23c042",
+    "sha": "4785c582127c704cba95c3fd58d3e98306ec0998",
     "map": {
       "skills/_shared": "skills/_shared",
       "skills/brooks-audit": "skills/brooks-audit",
@@ -40,7 +40,7 @@
   {
     "repo": "google-labs-code/design.md",
     "ref": "main",
-    "sha": "db977b3c1d1f309269f43d5d17ae828d54bd6ae3",
+    "sha": "a99ad1464276ee11fdf0ee875db579304eeed0e5",
     "map": {
       "docs": "skills/design-md/references/design.md"
     }
