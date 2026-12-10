@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "7235f2e420637801cb7a7ef210f51448f467e88c",
+    "sha": "6b31da1dc1b88259f599e00dd33099cf17b0dda2",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "9366ffea9ec3abcd0db4b807a322944a8ebc1d2f",
+    "sha": "528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45",
     "map": {
       "archify": "skills/archify"
     }
@@ -40,7 +40,7 @@
   {
     "repo": "google-labs-code/design.md",
     "ref": "main",
-    "sha": "a99ad1464276ee11fdf0ee875db579304eeed0e5",
+    "sha": "326ec860e51fce0241ce4d750df0fe880a374759",
     "map": {
       "docs": "skills/design-md/references/design.md"
     }
