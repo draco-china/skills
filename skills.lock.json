@@ -2,7 +2,7 @@
   {
     "repo": "Leonxlnx/taste-skill",
     "ref": "main",
-    "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
     "map": {
       "skills/taste-skill": "skills/design-taste-frontend"
     }
@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "e3f7ad851177ad61d699dfcb036a9337c5ba16f6",
+    "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
@@ -26,7 +26,7 @@
   {
     "repo": "hyhmrright/brooks-lint",
     "ref": "main",
-    "sha": "ec95cc745a0c9540f8f50d372e466fc42b19a8a6",
+    "sha": "648822dbfcd815d03d7cf85481b0692197d128a0",
     "map": {
       "skills/_shared": "skills/_shared",
       "skills/brooks-audit": "skills/brooks-audit",
