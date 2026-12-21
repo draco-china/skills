@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6",
+    "sha": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "7b8bf79125ce839b775cb5d538976f041ebaa3e2",
+    "sha": "fdca69ddb12499a0f1c9264f1857a8410bf3df49",
     "map": {
       "archify": "skills/archify"
     }
@@ -26,7 +26,7 @@
   {
     "repo": "hyhmrright/brooks-lint",
     "ref": "main",
-    "sha": "da4f34f69479dbef334f54b52784f90192fefcd3",
+    "sha": "d75f08384c3a3ec428b656990d2c323dee7995f5",
     "map": {
       "skills/_shared": "skills/_shared",
       "skills/brooks-audit": "skills/brooks-audit",
