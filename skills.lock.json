@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
+    "sha": "c65dbb6b6fa75df118629698b53190564d2e7843",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "fdca69ddb12499a0f1c9264f1857a8410bf3df49",
+    "sha": "35b223035dc0f99287838ed3d51f9ac373877ffe",
     "map": {
       "archify": "skills/archify"
     }
@@ -48,7 +48,7 @@
   {
     "repo": "VoltAgent/awesome-design-md",
     "ref": "main",
-    "sha": "f263c872e7ca1d41581cfee762df0017ce9018cc",
+    "sha": "990a5dcc995de6690a4af28ad65c2cad0b2eb475",
     "map": {
       "design-md": "skills/design-md/references/awesome-design-md"
     }
