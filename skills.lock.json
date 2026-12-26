@@ -2,7 +2,7 @@
   {
     "repo": "Leonxlnx/taste-skill",
     "ref": "main",
-    "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+    "sha": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
     "map": {
       "skills/taste-skill": "skills/design-taste-frontend"
     }
@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "dfc1d237aa85aace4f0a0b5d3dfd14a41626803a",
+    "sha": "db524262c0fb5816e768eb54929d5ff7bcd0b143",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "718cbb964558033915d88327b381ed73a4061538",
+    "sha": "3e0ecf78bfc4be91b0dc0069c35d8527f4ead3be",
     "map": {
       "archify": "skills/archify"
     }
