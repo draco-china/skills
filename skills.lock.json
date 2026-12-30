@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
+    "sha": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
