@@ -10,7 +10,7 @@
   {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "sha": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad",
+    "sha": "992e025dd2c1b4e8e85a8abbbbc409810e808e47",
     "map": {
       ".agents/skills/impeccable": "skills/impeccable"
     }
@@ -18,7 +18,7 @@
   {
     "repo": "tt-a1i/archify",
     "ref": "main",
-    "sha": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
+    "sha": "cbda75c83a56e32508554ddb94c5a7cc2c7c6a77",
     "map": {
       "archify": "skills/archify"
     }
